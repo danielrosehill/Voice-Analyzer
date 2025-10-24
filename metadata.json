@@ -1,0 +1,5 @@
+{
+  "name": "Voice Analyzer AI",
+  "description": "Upload an audio recording of a single speaker and receive a detailed analysis of their accent, speaking speed (words per minute), and phonetic characteristics, powered by the Gemini API.",
+  "requestFramePermissions": []
+}
